@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12.100000000000in" height="8.013333333333in" viewBox="0 0 3630 2404">
+  <title>Style 1 tapered wrap blank template</title>
+  <path id="bleed-silhouette" fill="white" d="M 56.46618,221.74189 A 8831.86364 8831.86364 0 0 1 3572.53382,221.74189 L 3148.05179,2358.00324 A 6653.86364 6653.86364 0 0 0 480.94821,2358.00324 Z"/>
+  <path id="trim-guide" style="display:none" fill="none" stroke="#242424" stroke-width="2" d="M 100.54007,251.13624 A 8794.36364 8794.36364 0 0 1 3528.45993,251.13624 L 3118.59995,2313.81018 A 6691.36364 6691.36364 0 0 0 510.40005,2313.81018 Z"/>
+  <path id="front-center-guide" style="display:none" stroke="#7045bc" stroke-dasharray="12 8" d="M 1814.5,82.5 V 2185.5"/>
+</svg>

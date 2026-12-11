@@ -1,0 +1,6 @@
+/images/output/*
+!/images/output/.gitkeep
+/images/test/*
+!/images/test/.gitkeep
+__pycache__/
+*.pyc
